@@ -3,11 +3,13 @@
 A SwiftUI storefront for a fictional skincare brand. Each product has two sizes, each with its own price, stock and SKU. The app carries the selected variant from search to checkout, even when the shopper closes and reopens the app with items in the bag.
 
 <p align="center">
-  <img src="App/Media.xcassets/Lume0.imageset/Lume0.jpg" width="23%" alt="LUMÉ Dew serum in a frosted pink dropper bottle">
-  <img src="App/Media.xcassets/Lume1.imageset/Lume1.jpg" width="23%" alt="LUMÉ Cloud cream">
-  <img src="App/Media.xcassets/Lume2.imageset/Lume2.jpg" width="23%" alt="LUMÉ Amber oil">
-  <img src="App/Media.xcassets/Lume3.imageset/Lume3.jpg" width="23%" alt="LUMÉ Rose hand balm">
+  <a href="Docs/Screenshots/home.png"><img src="Docs/Screenshots/home.png" width="24%" alt="LUMÉ home with a promo code and morning essentials"></a>
+  <a href="Docs/Screenshots/catalog.png"><img src="Docs/Screenshots/catalog.png" width="24%" alt="Catalog with categories and sale prices"></a>
+  <a href="Docs/Screenshots/product.png"><img src="Docs/Screenshots/product.png" width="24%" alt="Dew serum with the 30 ml size selected at €38"></a>
+  <a href="Docs/Screenshots/bag.png"><img src="Docs/Screenshots/bag.png" width="24%" alt="Shopping bag with free pickup and a €38 order total"></a>
 </p>
+
+<p align="center"><em>Home · Catalog · Product details · Bag</em><br>Captured on the iPhone 17 Pro Max simulator in demo mode.</p>
 
 **iOS 17+** · SwiftUI · Observation · Swift Package Manager · Swift Testing · XCUITest
 
