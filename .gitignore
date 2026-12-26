@@ -1,0 +1,13 @@
+.build/
+.swiftpm/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+.DS_Store
+
+*.sqlite*
+__pycache__/
+node_modules/
+
+*.xcresult
+.env

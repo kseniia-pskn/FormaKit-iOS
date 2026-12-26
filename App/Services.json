@@ -1,0 +1,10 @@
+{
+  "lume": {
+    "environment": "demo",
+    "baseURL": null,
+    "catalog": "catalog",
+    "account": "me",
+    "orders": "orders",
+    "login": null
+  }
+}

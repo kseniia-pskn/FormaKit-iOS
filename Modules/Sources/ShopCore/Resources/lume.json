@@ -1,0 +1,716 @@
+{
+  "schemaVersion": 1,
+  "storeID": "lume",
+  "brand": "LUMÉ",
+  "heading": {
+    "en": "Skin care",
+    "uk": "Догляд за шкірою",
+    "ru": "Уход за кожей"
+  },
+  "currency": "EUR",
+  "orders": null,
+  "collections": [
+    {
+      "id": "a",
+      "titles": {
+        "en": "Face",
+        "uk": "Обличчя",
+        "ru": "Лицо"
+      },
+      "productIDs": [
+        "lume-0",
+        "lume-1",
+        "lume-2"
+      ]
+    },
+    {
+      "id": "b",
+      "titles": {
+        "en": "Hands",
+        "uk": "Руки",
+        "ru": "Руки"
+      },
+      "productIDs": [
+        "lume-3"
+      ]
+    }
+  ],
+  "products": [
+    {
+      "id": "lume-0",
+      "title": {
+        "en": "Dew serum",
+        "uk": "Сироватка Dew",
+        "ru": "Сыворотка Dew"
+      },
+      "description": {
+        "en": "Light serum in frosted glass with a pipette.",
+        "uk": "Легка сироватка у матовому склі з піпеткою.",
+        "ru": "Лёгкая сыворотка в матовом стекле с пипеткой."
+      },
+      "images": [
+        "Lume0"
+      ],
+      "specifications": [
+        {
+          "id": "brand",
+          "name": {
+            "en": "Brand",
+            "uk": "Бренд",
+            "ru": "Бренд"
+          },
+          "value": {
+            "en": "LUMÉ",
+            "uk": "LUMÉ",
+            "ru": "LUMÉ"
+          }
+        }
+      ],
+      "variants": [
+        {
+          "id": "v0",
+          "sku": "LUME-1-1",
+          "price": 3800,
+          "compareAt": 4300,
+          "stock": 4,
+          "title": {
+            "en": "30 ml",
+            "uk": "30 ml",
+            "ru": "30 ml"
+          },
+          "attributes": [
+            {
+              "id": "option",
+              "name": {
+                "en": "Volume",
+                "uk": "Об’єм",
+                "ru": "Объём"
+              },
+              "value": {
+                "en": "30 ml",
+                "uk": "30 ml",
+                "ru": "30 ml"
+              }
+            }
+          ],
+          "image": "Lume0"
+        },
+        {
+          "id": "v1",
+          "sku": "LUME-1-2",
+          "price": 5800,
+          "compareAt": 6300,
+          "stock": 5,
+          "title": {
+            "en": "50 ml",
+            "uk": "50 ml",
+            "ru": "50 ml"
+          },
+          "attributes": [
+            {
+              "id": "option",
+              "name": {
+                "en": "Volume",
+                "uk": "Об’єм",
+                "ru": "Объём"
+              },
+              "value": {
+                "en": "50 ml",
+                "uk": "50 ml",
+                "ru": "50 ml"
+              }
+            }
+          ],
+          "image": "Lume0"
+        }
+      ]
+    },
+    {
+      "id": "lume-1",
+      "title": {
+        "en": "Cloud cream",
+        "uk": "Крем Cloud",
+        "ru": "Крем Cloud"
+      },
+      "description": {
+        "en": "Whipped face cream in a porcelain jar.",
+        "uk": "Повітряний крем для обличчя в порцеляновій банці.",
+        "ru": "Воздушный крем для лица в фарфоровой банке."
+      },
+      "images": [
+        "Lume1"
+      ],
+      "specifications": [
+        {
+          "id": "brand",
+          "name": {
+            "en": "Brand",
+            "uk": "Бренд",
+            "ru": "Бренд"
+          },
+          "value": {
+            "en": "LUMÉ",
+            "uk": "LUMÉ",
+            "ru": "LUMÉ"
+          }
+        }
+      ],
+      "variants": [
+        {
+          "id": "v0",
+          "sku": "LUME-2-1",
+          "price": 4600,
+          "compareAt": null,
+          "stock": 4,
+          "title": {
+            "en": "50 ml",
+            "uk": "50 ml",
+            "ru": "50 ml"
+          },
+          "attributes": [
+            {
+              "id": "option",
+              "name": {
+                "en": "Volume",
+                "uk": "Об’єм",
+                "ru": "Объём"
+              },
+              "value": {
+                "en": "50 ml",
+                "uk": "50 ml",
+                "ru": "50 ml"
+              }
+            }
+          ],
+          "image": "Lume1"
+        },
+        {
+          "id": "v1",
+          "sku": "LUME-2-2",
+          "price": 6900,
+          "compareAt": null,
+          "stock": 5,
+          "title": {
+            "en": "80 ml",
+            "uk": "80 ml",
+            "ru": "80 ml"
+          },
+          "attributes": [
+            {
+              "id": "option",
+              "name": {
+                "en": "Volume",
+                "uk": "Об’єм",
+                "ru": "Объём"
+              },
+              "value": {
+                "en": "80 ml",
+                "uk": "80 ml",
+                "ru": "80 ml"
+              }
+            }
+          ],
+          "image": "Lume1"
+        }
+      ]
+    },
+    {
+      "id": "lume-2",
+      "title": {
+        "en": "Amber oil",
+        "uk": "Олія Amber",
+        "ru": "Масло Amber"
+      },
+      "description": {
+        "en": "A silky cleansing oil with a pump dispenser.",
+        "uk": "Шовковиста очищувальна олія з дозатором.",
+        "ru": "Шелковистое очищающее масло с дозатором."
+      },
+      "images": [
+        "Lume2"
+      ],
+      "specifications": [
+        {
+          "id": "brand",
+          "name": {
+            "en": "Brand",
+            "uk": "Бренд",
+            "ru": "Бренд"
+          },
+          "value": {
+            "en": "LUMÉ",
+            "uk": "LUMÉ",
+            "ru": "LUMÉ"
+          }
+        }
+      ],
+      "variants": [
+        {
+          "id": "v0",
+          "sku": "LUME-3-1",
+          "price": 2900,
+          "compareAt": null,
+          "stock": 4,
+          "title": {
+            "en": "100 ml",
+            "uk": "100 ml",
+            "ru": "100 ml"
+          },
+          "attributes": [
+            {
+              "id": "option",
+              "name": {
+                "en": "Volume",
+                "uk": "Об’єм",
+                "ru": "Объём"
+              },
+              "value": {
+                "en": "100 ml",
+                "uk": "100 ml",
+                "ru": "100 ml"
+              }
+            }
+          ],
+          "image": "Lume2"
+        },
+        {
+          "id": "v1",
+          "sku": "LUME-3-2",
+          "price": 4200,
+          "compareAt": null,
+          "stock": 5,
+          "title": {
+            "en": "150 ml",
+            "uk": "150 ml",
+            "ru": "150 ml"
+          },
+          "attributes": [
+            {
+              "id": "option",
+              "name": {
+                "en": "Volume",
+                "uk": "Об’єм",
+                "ru": "Объём"
+              },
+              "value": {
+                "en": "150 ml",
+                "uk": "150 ml",
+                "ru": "150 ml"
+              }
+            }
+          ],
+          "image": "Lume2"
+        }
+      ]
+    },
+    {
+      "id": "lume-3",
+      "title": {
+        "en": "Rose hand balm",
+        "uk": "Бальзам для рук Rose",
+        "ru": "Бальзам для рук Rose"
+      },
+      "description": {
+        "en": "Rose-scented balm in a travel tube.",
+        "uk": "Бальзам з ароматом троянди у дорожній тубі.",
+        "ru": "Бальзам с ароматом розы в дорожном тюбике."
+      },
+      "images": [
+        "Lume3"
+      ],
+      "specifications": [
+        {
+          "id": "brand",
+          "name": {
+            "en": "Brand",
+            "uk": "Бренд",
+            "ru": "Бренд"
+          },
+          "value": {
+            "en": "LUMÉ",
+            "uk": "LUMÉ",
+            "ru": "LUMÉ"
+          }
+        }
+      ],
+      "variants": [
+        {
+          "id": "v0",
+          "sku": "LUME-4-1",
+          "price": 1600,
+          "compareAt": null,
+          "stock": 0,
+          "title": {
+            "en": "30 ml",
+            "uk": "30 ml",
+            "ru": "30 ml"
+          },
+          "attributes": [
+            {
+              "id": "option",
+              "name": {
+                "en": "Volume",
+                "uk": "Об’єм",
+                "ru": "Объём"
+              },
+              "value": {
+                "en": "30 ml",
+                "uk": "30 ml",
+                "ru": "30 ml"
+              }
+            }
+          ],
+          "image": "Lume3"
+        },
+        {
+          "id": "v1",
+          "sku": "LUME-4-2",
+          "price": 2500,
+          "compareAt": null,
+          "stock": 5,
+          "title": {
+            "en": "60 ml",
+            "uk": "60 ml",
+            "ru": "60 ml"
+          },
+          "attributes": [
+            {
+              "id": "option",
+              "name": {
+                "en": "Volume",
+                "uk": "Об’єм",
+                "ru": "Объём"
+              },
+              "value": {
+                "en": "60 ml",
+                "uk": "60 ml",
+                "ru": "60 ml"
+              }
+            }
+          ],
+          "image": "Lume3"
+        }
+      ]
+    }
+  ],
+  "commerce": {
+    "home": [
+      {
+        "id": "welcome",
+        "kind": "banner",
+        "title": {
+          "en": "The ritual",
+          "uk": "Етапи догляду",
+          "ru": "Этапы ухода"
+        },
+        "subtitle": {
+          "en": "Save 10% with the code",
+          "uk": "Знижка 10% за кодом",
+          "ru": "Скидка 10% по коду"
+        },
+        "productIDs": [
+          "lume-0"
+        ],
+        "code": "LUME10"
+      },
+      {
+        "id": "curated",
+        "kind": "shelf",
+        "title": {
+          "en": "Morning essentials",
+          "uk": "Ранковий догляд",
+          "ru": "Утренний уход"
+        },
+        "productIDs": [
+          "lume-1",
+          "lume-2",
+          "lume-3"
+        ]
+      }
+    ],
+    "coupons": [
+      {
+        "code": "LUME10",
+        "minimum": 0,
+        "percent": 10
+      }
+    ],
+    "delivery": [
+      {
+        "id": "pickup",
+        "title": {
+          "en": "Pickup",
+          "uk": "Самовивіз",
+          "ru": "Самовывоз"
+        },
+        "estimate": {
+          "en": "Next business day",
+          "uk": "Наступного робочого дня",
+          "ru": "На следующий рабочий день"
+        },
+        "fee": 0,
+        "requiresAddress": false
+      },
+      {
+        "id": "standard",
+        "title": {
+          "en": "Standard shipping",
+          "uk": "Стандартна доставка",
+          "ru": "Стандартная доставка"
+        },
+        "estimate": {
+          "en": "3–5 business days",
+          "uk": "3–5 робочих днів",
+          "ru": "3–5 рабочих дней"
+        },
+        "fee": 450,
+        "freeFrom": 8000,
+        "requiresAddress": true
+      },
+      {
+        "id": "express",
+        "title": {
+          "en": "Express courier",
+          "uk": "Експрес-кур’єр",
+          "ru": "Экспресс-курьер"
+        },
+        "estimate": {
+          "en": "1–2 business days",
+          "uk": "1–2 робочі дні",
+          "ru": "1–2 рабочих дня"
+        },
+        "fee": 1200,
+        "requiresAddress": true
+      }
+    ],
+    "layout": [
+      {
+        "id": "hero",
+        "kind": "hero",
+        "source": "welcome",
+        "productIDs": [
+          "lume-1",
+          "lume-2"
+        ]
+      },
+      {
+        "id": "picks",
+        "kind": "shelf",
+        "source": "curated"
+      },
+      {
+        "id": "categories",
+        "kind": "categories",
+        "title": {
+          "en": "Shop by category",
+          "uk": "Категорії",
+          "ru": "Категории"
+        },
+        "enabled": true
+      },
+      {
+        "id": "collections",
+        "kind": "collections",
+        "enabled": false
+      },
+      {
+        "id": "sale",
+        "kind": "sale"
+      },
+      {
+        "id": "recent",
+        "kind": "recent"
+      },
+      {
+        "id": "benefits",
+        "kind": "benefits",
+        "title": {
+          "en": "Good to know",
+          "uk": "Варто знати",
+          "ru": "Полезно знать"
+        },
+        "items": [
+          {
+            "title": {
+              "en": "Free standard shipping",
+              "uk": "Безкоштовна стандартна доставка",
+              "ru": "Бесплатная стандартная доставка"
+            },
+            "body": {
+              "en": "From 80 EUR after discounts.",
+              "uk": "Від 80 EUR після знижок.",
+              "ru": "От 80 EUR после скидок."
+            }
+          },
+          {
+            "title": {
+              "en": "Save for later",
+              "uk": "Збережіть на потім",
+              "ru": "Сохраните на потом"
+            },
+            "body": {
+              "en": "Tap the heart to keep your favourites together.",
+              "uk": "Торкніться серця, щоб зберегти товар.",
+              "ru": "Нажмите на сердечко, чтобы сохранить товар."
+            }
+          }
+        ]
+      },
+      {
+        "id": "faq",
+        "kind": "faq",
+        "title": {
+          "en": "Store guide",
+          "uk": "Про магазин",
+          "ru": "О магазине"
+        },
+        "items": [
+          {
+            "title": {
+              "en": "About us",
+              "uk": "Про нас",
+              "ru": "О нас"
+            },
+            "body": {
+              "en": "LUMÉ is a demo store.",
+              "uk": "LUMÉ — демонстраційний магазин.",
+              "ru": "LUMÉ — демонстрационный магазин."
+            }
+          },
+          {
+            "title": {
+              "en": "Delivery",
+              "uk": "Доставка",
+              "ru": "Доставка"
+            },
+            "body": {
+              "en": "Compare delivery times and fees in your bag.",
+              "uk": "Порівняйте строки й вартість доставки у кошику.",
+              "ru": "Сравните сроки и стоимость доставки в корзине."
+            }
+          },
+          {
+            "title": {
+              "en": "Returns",
+              "uk": "Повернення",
+              "ru": "Возвраты"
+            },
+            "body": {
+              "en": "Demo orders are never shipped. No return is needed.",
+              "uk": "Демозамовлення не надсилаються. Повертати нічого не потрібно.",
+              "ru": "Демозаказы не отправляются. Возвращать ничего не нужно."
+            }
+          },
+          {
+            "title": {
+              "en": "Where do I enter a code?",
+              "uk": "Де ввести промокод?",
+              "ru": "Где ввести промокод?"
+            },
+            "body": {
+              "en": "Use the offer at the top or enter the code in your bag.",
+              "uk": "Натисніть на промокод у банері або введіть його в кошику.",
+              "ru": "Нажмите на промокод в баннере или введите его в корзине."
+            }
+          }
+        ]
+      },
+      {
+        "id": "new",
+        "kind": "shelf",
+        "title": {
+          "en": "New arrivals",
+          "uk": "Новинки",
+          "ru": "Новинки"
+        },
+        "productIDs": [
+          "lume-3",
+          "lume-0"
+        ],
+        "enabled": false
+      },
+      {
+        "id": "bestsellers",
+        "kind": "shelf",
+        "title": {
+          "en": "Best sellers",
+          "uk": "Бестселери",
+          "ru": "Бестселлеры"
+        },
+        "productIDs": [
+          "lume-3",
+          "lume-0"
+        ],
+        "enabled": false
+      },
+      {
+        "id": "recommended",
+        "kind": "shelf",
+        "title": {
+          "en": "You may like",
+          "uk": "Вам може сподобатися",
+          "ru": "Вам может понравиться"
+        },
+        "productIDs": [
+          "lume-3",
+          "lume-0"
+        ],
+        "enabled": false
+      },
+      {
+        "id": "reviews",
+        "kind": "reviews",
+        "title": {
+          "en": "Sample review",
+          "uk": "Приклад відгуку",
+          "ru": "Пример отзыва"
+        },
+        "enabled": false,
+        "items": [
+          {
+            "title": {
+              "en": "Demo · Alex",
+              "uk": "Демо · Алекс",
+              "ru": "Демо · Алекс"
+            },
+            "body": {
+              "en": "I found a size that fits perfectly.",
+              "uk": "Мені вдалося підібрати ідеальний розмір.",
+              "ru": "Удалось подобрать идеальный размер."
+            }
+          }
+        ]
+      }
+    ],
+    "tabs": [
+      "home",
+      "catalog",
+      "saved",
+      "bag"
+    ]
+  },
+  "landingTitle": {
+    "en": "A daily ritual",
+    "uk": "Щоденний ритуал",
+    "ru": "Ежедневный ритуал"
+  },
+  "design": {
+    "wordmark": "LUMÉ",
+    "light": {
+      "paper": "#FFF7F4",
+      "ink": "#4B272B",
+      "accent": "#903F50"
+    },
+    "dark": {
+      "paper": "#311D25",
+      "ink": "#FFF0E9",
+      "accent": "#F6AAB5"
+    },
+    "face": "serif",
+    "cards": "clean",
+    "radius": 15,
+    "buttonRadius": 26,
+    "mode": "light",
+    "splash": true
+  }
+}
